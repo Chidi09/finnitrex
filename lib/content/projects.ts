@@ -158,6 +158,86 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: "gardenroom-studio",
+    title: "Gardenroom Studio",
+    category: "SaaS",
+    description:
+      "Interactive 2D and 3D garden-room configurator and business workspace enabling teams to embed live designers, capture enquiries, and manage their sales pipeline.",
+    challenge:
+      "Garden-room builders needed a way for customers to visualize bespoke designs with real clearances while keeping website enquiries, quotes, and team workflows connected in one system.",
+    approach:
+      "Built an embeddable 2D/3D configurator paired with cladding, roof, and glazing customization, multi-collection templates, and a unified CRM workspace with website-builder integrations.",
+    proofPoints: [
+      "Delivered real-time 2D and 3D room design across 13 templates in 3 collections.",
+      "Built an embeddable configurator that feeds customer designs directly into lead pipelines.",
+      "Connected finish comparisons, website publishing, and enquiry management in one platform.",
+    ],
+    previewImage: "/previews/gardenroom-studio.png",
+    techStack: ["Next.js", "Three.js", "TypeScript", "Tailwind"],
+    liveUrl: "https://3dgardenroomstudio.com",
+    featured: true,
+  },
+  {
+    slug: "deniqwears",
+    title: "Deniqwears",
+    category: "E-Commerce",
+    description:
+      "Contemporary womenswear e-commerce storefront showcasing statement dresses, sets, and occasion pieces in linen, Ankara cotton, and amwete across sizes 10 to 20.",
+    challenge:
+      "The fashion brand needed an editorial online store that presented seasonal collections cleanly, supported inclusive sizing guidance, and made US shopping seamless from discovery to checkout.",
+    approach:
+      "Crafted a high-contrast storefront with curated seasonal edits, intuitive size-chart guidance, fast collection browsing, and a streamlined cart and checkout flow.",
+    proofPoints: [
+      "Built a complete direct-to-consumer storefront shipping contemporary womenswear across the USA.",
+      "Structured seasonal editorial collections with inclusive size 10–20 discovery and size charts.",
+      "Delivered responsive product browsing, search, bag management, and protected checkout.",
+    ],
+    previewImage: "/previews/deniqwears.png",
+    techStack: ["Next.js", "React", "TypeScript", "Tailwind"],
+    liveUrl: "https://deniqwears.com",
+    featured: true,
+  },
+  {
+    slug: "garden-rooms-for-you",
+    title: "Garden Rooms For You",
+    category: "Architecture",
+    description:
+      "Bespoke insulated garden room showcase and enquiry platform featuring Zero Maintenance, Contemporary, and Traditional builds tailored to client measurements.",
+    challenge:
+      "The business needed a refined digital presence to differentiate its three signature garden room styles, communicate craftsmanship clearly, and convert homeowners into project enquiries.",
+    approach:
+      "Designed an editorial marketing platform with structured style comparisons, project galleries, transparent pricing pathways, and guided project consultation flows.",
+    proofPoints: [
+      "Showcased three signature garden room lines: Zero Maintenance, Contemporary, and Traditional.",
+      "Paired visual project galleries with clear pricing and direct consultation pathways.",
+      "Delivered a fast, responsive web experience built to turn local search traffic into enquiries.",
+    ],
+    previewImage: "/previews/garden-rooms-for-you.png",
+    techStack: ["Next.js", "Three.js", "TypeScript", "Tailwind"],
+    liveUrl: "https://www.gardenroomsforyou.co.uk",
+    featured: true,
+  },
+  {
+    slug: "fascord",
+    title: "Fascord Limited",
+    category: "Logistics",
+    description:
+      "UK domestic courier and international freight-forwarding platform covering 240+ global destinations with instant shipping quotes, parcel collection booking, and live tracking.",
+    challenge:
+      "Customers shipping parcels domestically and internationally needed fast quote calculations, clear service options, and real-time shipment visibility without relying on manual phone bookings.",
+    approach:
+      "Built a conversion-focused logistics platform with instant quote workflows, live parcel milestone tracking, dedicated international cargo routes, and clear service notices.",
+    proofPoints: [
+      "Supports UK domestic courier deliveries and international freight across 240+ destinations.",
+      "Integrated instant quote generation alongside real-time parcel milestone tracking.",
+      "Streamlined door-to-door collection booking for both personal gifts and commercial cargo.",
+    ],
+    previewImage: "/previews/fascord.png",
+    techStack: ["Next.js", "React", "TypeScript", "Tailwind"],
+    liveUrl: "https://www.fascord.co.uk",
+    featured: true,
+  },
+  {
     slug: "fluxpay-crypto-gateway",
     title: "FluxPay",
     category: "Web3",
